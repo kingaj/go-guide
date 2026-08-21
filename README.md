@@ -3,7 +3,7 @@
 A practical, project-driven roadmap for engineers who already think in Java and want to be
 productive in Go. Not "hello world" productive — *ship a service to production* productive.
 
-**Read it online:** https://YOUR-USERNAME.github.io/go-guide/
+**Read it online:** https://kingaj.github.io/go-guide/
 **Download the PDF:** [Go-for-Java-Developers.pdf](public/Go-for-Java-Developers.pdf) (109 pages)
 
 Written against **Go 1.26**. Every chapter puts the Java you know next to its Go equivalent —
