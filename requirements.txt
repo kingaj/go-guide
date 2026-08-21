@@ -1,0 +1,5 @@
+markdown==3.7
+Pygments==2.18.0
+weasyprint==69.0
+fonttools==4.55.0
+brotli==1.1.0
