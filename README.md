@@ -58,39 +58,3 @@ public/       what gets deployed: index.html (self-contained) + the PDF
 `public/index.html` is a single file with the fonts, styles, and syntax highlighting all
 embedded — it makes **zero network requests** and works offline. Save it anywhere and
 double-click.
-
-## Editing and rebuilding
-
-Edit the markdown in `content/`, then rebuild both outputs:
-
-```bash
-pip install -r requirements.txt   # first time only
-make                              # rebuilds public/index.html and the PDF
-make serve                        # preview at http://localhost:8000
-```
-
-WeasyPrint (the PDF renderer) needs a couple of system libraries:
-
-```bash
-# Debian/Ubuntu
-sudo apt-get install libpango-1.0-0 libpangoft2-1.0-0 libharfbuzz-subset0
-# macOS
-brew install pango
-```
-
-Commit the regenerated files in `public/` — that is what GitHub Pages serves.
-
-> The site build embeds Poppins, Lora, and DejaVu Sans Mono if it finds them installed on the
-> machine. If it can't, it falls back to loading the fonts from Google Fonts instead, and tells
-> you so. Either way the page renders correctly.
-
-## Deployment
-
-Pushing to `main` publishes the site automatically via `.github/workflows/deploy.yml`.
-
-One-time setup: **Settings → Pages → Build and deployment → Source: GitHub Actions**.
-
-## License
-
-The written content is licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) —
-share it, adapt it, teach from it, just keep the attribution. The build scripts are MIT.
